@@ -110,21 +110,21 @@ button {
 }
 #titleStat {
   position: fixed;
-  top: 80px;
+  top: 30px;
   font-size: 20px;
 }
 #patternStat {
   position: fixed;
-  top: 100px;
+  top: 50px;
   font-size: 15px;
 }
 #ballNumberStat {
   position: fixed;
-  top: 115px;
+  top: 65px;
   font-size: 15px;
 }
 #typeStat {
   position: fixed;
-  top: 130px;
+  top: 80px;
   font-size: 15px;
 }
